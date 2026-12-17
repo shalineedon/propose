@@ -1,0 +1,194 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="theme-color" content="#190d20">
+
+  <title>A Surprise For You ❤️</title>
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <div class="hearts" id="hearts"></div>
+
+  <!-- Background music -->
+  <audio id="music" loop>
+    <source src="assets/piano.mp3" type="audio/mpeg">
+  </audio>
+
+  <main class="container">
+
+    <!-- INTRO SCREEN -->
+    <section class="screen active" id="intro">
+
+      <div class="sparkle">✨ 💗 ✨</div>
+
+      <p class="small-title">
+        A LITTLE SURPRISE FOR YOU
+      </p>
+
+      <h1>Someone has a message for you...</h1>
+
+      <div class="gift" id="gift">🎁</div>
+
+      <p class="subtitle">
+        I have something special inside this gift.
+      </p>
+
+      <button onclick="openGift()">
+        Open Your Surprise 💗
+      </button>
+
+    </section>
+
+
+    <!-- LOVE MESSAGE -->
+    <section class="screen" id="message">
+
+      <div class="heart">❤️</div>
+
+      <h1>You Make My World Beautiful</h1>
+
+      <p>
+        If I could choose one person in this
+        entire universe, I would choose you.
+
+        Every single time.
+      </p>
+
+      <button onclick="showScreen('letter')">
+        Read My Heart 💌
+      </button>
+
+    </section>
+
+
+    <!-- LOVE LETTER -->
+    <section class="screen" id="letter">
+
+      <div class="letter">
+
+        <h2>My Dearest ❤️</h2>
+
+        <p>
+          You are my favourite notification,
+          my happiest thought, and my sweetest
+          reason to smile.
+        </p>
+
+        <p>
+          I don't need a perfect world.
+          I just want a world where I have you.
+        </p>
+
+        <p>
+          Thank you for being part of my life.
+          You make ordinary moments feel magical.
+        </p>
+
+        <h3>With all my love, Forever 💗</h3>
+
+      </div>
+
+      <button onclick="showScreen('voice')">
+        One More Surprise 🎙️
+      </button>
+
+    </section>
+
+
+    <!-- VOICE AND MUSIC -->
+    <section class="screen" id="voice">
+
+      <div class="heart">🎹</div>
+
+      <h1>A Melody For Us</h1>
+
+      <p>Listen to something beautiful.</p>
+
+      <button onclick="toggleMusic()" id="musicBtn">
+        ▶ Play Romantic Music
+      </button>
+
+      <div class="voice-player">
+
+        <h2>🎙️ A Voice From My Heart</h2>
+
+        <p>
+          Close your eyes and listen to my heart ❤️
+        </p>
+
+        <label for="voiceSelect">
+          Choose a voice
+        </label>
+
+        <select id="voiceSelect">
+          <option value="">Loading voices...</option>
+        </select>
+
+        <button onclick="speakLove()">
+          ❤️ Play My Love Message
+        </button>
+
+        <button onclick="stopVoice()" class="secondary">
+          ⏹ Stop Voice
+        </button>
+
+        <p id="voiceStatus">
+          Waiting for your love...
+        </p>
+
+      </div>
+
+      <button onclick="showScreen('final')">
+        See The Final Surprise 💍
+      </button>
+
+    </section>
+
+
+    <!-- FINAL SURPRISE -->
+    <section class="screen" id="final">
+
+      <div class="ring">💍</div>
+
+      <p class="small-title">ONE LAST THING...</p>
+
+      <h1>You Are My Forever Person</h1>
+
+      <div class="big-heart">❤️</div>
+
+      <h2>I LOVE YOU</h2>
+
+      <p>
+        Today, tomorrow, and every tomorrow
+        after that.
+      </p>
+
+      <p class="signature">
+        Made with love, just for you. 💗
+      </p>
+
+      <button onclick="restart()">
+        Experience Again ↻
+      </button>
+
+      <button class="secondary" onclick="shareWebsite()">
+        Share This Surprise 💌
+      </button>
+
+    </section>
+
+  </main>
+
+  <script src="js/script.js"></script>
+
+</body>
+</html>
